@@ -1,0 +1,12 @@
+show ip
+
+NAME        : PC4[1]
+IP/MASK     : 172.22.104.14/26
+GATEWAY     : 172.22.104.7
+DNS         : 
+MAC         : 00:50:79:66:68:03
+LPORT       : 26854
+RHOST:PORT  : 127.0.0.1:26855
+MTU         : 1500
+
+PC4> 

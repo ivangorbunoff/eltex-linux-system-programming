@@ -1,0 +1,15 @@
+
+
+PC2> show ip
+
+NAME        : PC2[1]
+IP/MASK     : 172.16.102.12/26
+GATEWAY     : 172.16.102.5
+DNS         : 
+MAC         : 00:50:79:66:68:01
+LPORT       : 26850
+RHOST:PORT  : 127.0.0.1:26851
+MTU         : 1500
+
+
+PC2> 

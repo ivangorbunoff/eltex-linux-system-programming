@@ -1,0 +1,12 @@
+show ip
+
+NAME        : PC1[1]
+IP/MASK     : 172.16.101.11/26
+GATEWAY     : 172.16.101.4
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 26848
+RHOST:PORT  : 127.0.0.1:26849
+MTU         : 1500
+
+PC1> 

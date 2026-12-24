@@ -1,0 +1,6 @@
+Gateway of last resort is 172.21.38.3 to network 0.0.0.0
+
+     172.21.0.0/16 is variably subnetted, 2 subnets, 2 masks
+C       172.21.38.0/28 is directly connected, FastEthernet0/0
+C       172.21.105.0/26 is directly connected, FastEthernet1/0
+O*IA 0.0.0.0/0 [110/2] via 172.21.38.3, 02:36:45, FastEthernet0/0

@@ -1,0 +1,12 @@
+show ip
+
+NAME        : PC3[1]
+IP/MASK     : 172.22.103.13/26
+GATEWAY     : 172.22.103.6
+DNS         : 
+MAC         : 00:50:79:66:68:02
+LPORT       : 26852
+RHOST:PORT  : 127.0.0.1:26853
+MTU         : 1500
+
+PC3> 

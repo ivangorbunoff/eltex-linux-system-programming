@@ -1,0 +1,20 @@
+Gateway of last resort is not set
+
+     172.16.0.0/16 is variably subnetted, 4 subnets, 2 masks
+C       172.16.45.0/28 is directly connected, FastEthernet1/0
+R       172.16.15.0/28 [120/1] via 172.16.45.5, 00:00:14, FastEthernet1/0
+C       172.16.101.0/26 is directly connected, FastEthernet0/0
+R       172.16.102.0/26 [120/1] via 172.16.45.5, 00:00:14, FastEthernet1/0
+     172.21.0.0/16 is variably subnetted, 2 subnets, 2 masks
+R       172.21.38.0/28 [120/2] via 172.16.45.5, 00:00:14, FastEthernet1/0
+R       172.21.105.0/26 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+     172.20.0.0/28 is subnetted, 3 subnets
+R       172.20.23.0 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+R       172.20.12.0 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+R       172.20.13.0 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+     172.22.0.0/16 is variably subnetted, 5 subnets, 2 masks
+R       172.22.37.0/28 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+R       172.22.26.0/28 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+R       172.22.104.0/26 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+R       172.22.103.0/26 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0
+R       172.22.67.0/28 [120/2] via 172.16.45.5, 00:00:16, FastEthernet1/0

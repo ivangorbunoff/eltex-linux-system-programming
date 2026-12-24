@@ -1,0 +1,21 @@
+Gateway of last resort is not set
+
+     172.16.0.0/16 is variably subnetted, 4 subnets, 2 masks
+O E2    172.16.45.0/28 [110/20] via 172.20.12.1, 01:59:15, FastEthernet0/0.12
+O E2    172.16.15.0/28 [110/20] via 172.20.12.1, 01:59:15, FastEthernet0/0.12
+O E2    172.16.101.0/26 [110/20] via 172.20.12.1, 01:59:15, FastEthernet0/0.12
+O E2    172.16.102.0/26 [110/20] via 172.20.12.1, 01:59:15, FastEthernet0/0.12
+     172.21.0.0/16 is variably subnetted, 2 subnets, 2 masks
+O IA    172.21.38.0/28 [110/2] via 172.20.23.3, 01:59:25, FastEthernet0/0.23
+O IA    172.21.105.0/26 [110/3] via 172.20.23.3, 01:59:27, FastEthernet0/0.23
+     172.20.0.0/28 is subnetted, 3 subnets
+C       172.20.23.0 is directly connected, FastEthernet0/0.23
+C       172.20.12.0 is directly connected, FastEthernet0/0.12
+O       172.20.13.0 [110/2] via 172.20.23.3, 01:59:27, FastEthernet0/0.23
+                    [110/2] via 172.20.12.1, 01:59:27, FastEthernet0/0.12
+     172.22.0.0/16 is variably subnetted, 5 subnets, 2 masks
+O       172.22.37.0/28 [110/3] via 172.22.26.6, 02:31:42, FastEthernet1/0
+C       172.22.26.0/28 is directly connected, FastEthernet1/0
+O       172.22.104.0/26 [110/3] via 172.22.26.6, 02:31:42, FastEthernet1/0
+O       172.22.103.0/26 [110/2] via 172.22.26.6, 02:31:42, FastEthernet1/0
+O       172.22.67.0/28 [110/2] via 172.22.26.6, 02:31:42, FastEthernet1/0

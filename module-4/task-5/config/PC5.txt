@@ -1,0 +1,12 @@
+show ip
+
+NAME        : PC5[1]
+IP/MASK     : 172.21.105.15/26
+GATEWAY     : 172.21.105.8
+DNS         : 
+MAC         : 00:50:79:66:68:04
+LPORT       : 26856
+RHOST:PORT  : 127.0.0.1:26857
+MTU         : 1500
+
+PC5> 
